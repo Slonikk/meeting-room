@@ -1,0 +1,27 @@
+{
+  "pc": 1,
+  "capabilities": {
+    "sensors": {
+      "door":1,
+      "motion":2,
+      "smoke":3,
+      "volume":4
+    },
+    "relays": {
+      "light1":1,
+      "light2":2,
+      "light3":3,
+      "fan":4,
+      "glass_dim":5,
+      "lock":6
+    },
+    "strip1": {
+      "length": 600,
+      "rgb": 1
+    },
+    "strip2": {
+      "length": 600,
+      "rgb": 1
+    }
+  }
+}

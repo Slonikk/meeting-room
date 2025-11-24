@@ -1,0 +1,23 @@
+{
+  "pc": 2,
+  "capabilities": {
+    "sensors": {
+      "door": 1,
+      "motion": 2,
+      "smoke": 3,
+      "volume": 4
+    },
+    "strip1": {
+      "length": 0
+    },
+    "strip2": {
+      "length": 300
+    },
+    "pca9685": {
+      "light1": { "channel": 9, "type": "relay" },
+      "light2": { "channel": 10, "type": "relay" },
+      "dimmer1": { "channel": 11, "type": "pwm" },
+      "led_strip_power": { "channel": 12, "type": "relay" }
+    }
+  }
+}
